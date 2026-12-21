@@ -47,7 +47,7 @@ zinit light jeffreytse/zsh-vi-mode
 zinit snippet OMZP::git
 zinit snippet OMZP::sudo
 # zinit snippet OMZP::tmuxinator
-zinit snippet OMZP::docker
+# zinit snippet OMZP::docker
 zinit snippet OMZP::command-not-found
 
 # Disable the cursor style feature
