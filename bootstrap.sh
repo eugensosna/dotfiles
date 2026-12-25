@@ -29,7 +29,7 @@ USER=${USER:-$(id -un)}
 # a stalled download (bad Wi-Fi, a slow mirror) gives up after 30 s instead of hanging forever
 export GIT_HTTP_LOW_SPEED_LIMIT=1000 GIT_HTTP_LOW_SPEED_TIME=30
 
-REPO_URL="${DOTFILES_REPO:-https://github.com/CodeOpsHQ/dotfiles.git}"
+REPO_URL="${DOTFILES_REPO:-https://github.com/eugensosna/dotfiles.git}"
 DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles}"
 STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/dotfiles"
 BACKUP_DIR="$HOME/.dotfiles-backup/$(date +%Y-%m-%d_%H%M%S)"
