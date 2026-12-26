@@ -4,7 +4,7 @@ This repository contains my personal configuration files and scripts for optimiz
 ## One command (Fedora and Ubuntu)
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/CodeOpsHQ/dotfiles/main/bootstrap.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/eugensosna/dotfiles/main/bootstrap.sh)
 ```
 
 Read [`bootstrap.sh`](bootstrap.sh) before you run it. It:
